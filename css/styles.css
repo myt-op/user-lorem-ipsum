@@ -1,0 +1,22 @@
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.user-card {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 15px;
+    width: 300px;
+    background: #fafafa;
+}
+
+.avatar {
+    width: 80px;
+    height: 80px;
+    background: gray;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
